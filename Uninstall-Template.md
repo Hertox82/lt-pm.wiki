@@ -13,7 +13,7 @@ const depl = path.resolve(__dirname+'/../test/toDeploy');    // <- Folder to Dec
 const pm = new PackageManger(compr,cwd,depl);
 //this info passed by third party
 const listOfInstalled =[
-    new Template('nameTemplate','vendor1','1.0.0')
+    new Template('vendor1','nameTemplate','1.0.0')
 ];
 
 // Passing to PackageManger the list of Installed Plugin

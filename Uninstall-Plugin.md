@@ -30,3 +30,5 @@ this.listOfInstalled.forEach((pl)=>{
     });
 this.listOfInstalled = pm.getListPluginInstalled();
 ```
+
+[<< Back](https://github.com/Hertox82/lt-pm/wiki/Plugin)

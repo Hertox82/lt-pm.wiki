@@ -31,3 +31,5 @@ let listPluginRepo = pm.getLatestPluginRepo();
         }
     );
 ```
+
+[<< Back](https://github.com/Hertox82/lt-pm/wiki/Plugin)

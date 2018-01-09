@@ -31,3 +31,5 @@ let listOfInstalled = pm.getListPluginInstalled();
         }
     });
 ```
+
+[<< Back](https://github.com/Hertox82/lt-pm/wiki/Plugin)

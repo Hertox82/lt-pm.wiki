@@ -11,6 +11,6 @@ npm install -g lt-pm
 - [CLI](https://github.com/Hertox82/lt-pm/wiki/CLI)
 - [API](https://github.com/Hertox82/lt-pm/wiki/API)
 - [Plugin](https://github.com/Hertox82/lt-pm/wiki/Plugin)
-- Template
+- [Template](https://github.com/Hertox82/lt-pm/wiki/Template)
 - Change Log
 - Todo list

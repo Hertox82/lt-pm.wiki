@@ -10,7 +10,7 @@ npm install -g lt-pm
 
 - [CLI](https://github.com/Hertox82/lt-pm/wiki/CLI)
 - [API](https://github.com/Hertox82/lt-pm/wiki/API)
-- Plugin
+- [Plugin](https://github.com/Hertox82/lt-pm/wiki/Plugin)
 - Install Template
 - Uninstall Template
 - Packing Template

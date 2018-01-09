@@ -26,3 +26,5 @@ let randomIndex = Math.floor(Math.random() * listTemplateRepo.length);
 pm.deleteTemplate(listTemplateRepo[randomIndex]);
 listTemplateRepo = pm.getLatestTemplateRepo();
 ```
+
+[<< Back](https://github.com/Hertox82/lt-pm/wiki/Template)

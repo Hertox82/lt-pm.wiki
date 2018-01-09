@@ -1,0 +1,22 @@
+# lt-pm
+
+This is a Lortom Package Manager and allows to manage all package of Lortom CMS.
+
+install this package globally:
+
+```bash
+npm install -g lt-pm
+```
+
+- CLI
+- API
+- Install Plugin
+- Uninstall Plugin
+- Packing Plugin
+- Delete Plugin
+- Install Template
+- Uninstall Template
+- Packing Template
+- Delete Template
+- Change Log
+- Todo list

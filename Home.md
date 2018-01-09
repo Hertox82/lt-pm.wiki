@@ -8,7 +8,7 @@ install this package globally:
 npm install -g lt-pm
 ```
 
-- CLI
+- [CLI](https://github.com/Hertox82/lt-pm/wiki/CLI)
 - API
 - Install Plugin
 - Uninstall Plugin

@@ -29,3 +29,5 @@ this.listOfInstalled.forEach((tp)=>{
     });
 this.listOfInstalled = pm.getListTemplateInstalled();
 ```
+
+[<< Back](https://github.com/Hertox82/lt-pm/wiki/Template)

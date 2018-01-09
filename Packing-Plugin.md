@@ -26,7 +26,7 @@ let listPluginRepo = pm.getLatestPluginRepo();
 let listOfInstalled = pm.getListPluginInstalled();
 
     listOfInstalled.forEach((plug) => {
-        if(!plug.compress) {
+        if(!plug.packed) {
             pm.packagePlugin(plug);
         }
     });

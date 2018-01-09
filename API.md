@@ -89,3 +89,5 @@ The `PackageManger` have this API method:
         public deleteTemplate(template: Template);
     }
 ```
+
+[<< Back](https://github.com/Hertox82/lt-pm/wiki)

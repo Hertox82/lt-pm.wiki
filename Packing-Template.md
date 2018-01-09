@@ -30,3 +30,5 @@ let listOfInstalled = pm.getListTemplateInstalled();
         }
     });
 ```
+
+[<< Back](https://github.com/Hertox82/lt-pm/wiki/Template)

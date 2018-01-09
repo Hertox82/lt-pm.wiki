@@ -27,3 +27,5 @@ let randomIndex = Math.floor(Math.random() * listPluginRepo.length);
 pm.deletePlugin(listPluginRepo[randomIndex]);
 listPluginRepo = pm.getLatestPluginRepo();
 ```
+
+[<< Back](https://github.com/Hertox82/lt-pm/wiki/Plugin)

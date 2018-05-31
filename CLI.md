@@ -25,6 +25,8 @@ Actually there is a CLI that pack, delete pack, install and uninstall a Plugin
     deltemp <pack>      this command is to delete packed template
     install-t <pack>    this command is to install a template
     uninstall-t <pack>  this command is to uninstall a template
+    activate-t <pack>   this command is to activate a template
+    deactivate-t <pack> this command is to deactivate a template
     test                this command is only for testing process.cwd()
 ```
 

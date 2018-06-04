@@ -20,7 +20,8 @@ Actually there is a CLI that pack, delete pack, install and uninstall a Plugin
     install <pack>      this command is to install a plugin
     uninstall <pack>    this command is to uninstall a plugin
     latest              this command return all latest package inside of repo folder
-    latest-template     this command return all latest template inside of repo folder
+    latest-template     this command return all latest templates inside of repo folder
+    latest-plugin       this command return all latest plugins insde of repo folder
     package-t <pack>    this command is to package a template
     deltemp <pack>      this command is to delete packed template
     install-t <pack>    this command is to install a template
